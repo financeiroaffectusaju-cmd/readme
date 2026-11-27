@@ -23,27 +23,24 @@ Pacientes atendidos sem coleta de biometria (limite de 4 coletas por dia) ficam 
 
 ## Salas livres para novos atendimentos (27/11/2026)
 Fonte: planilha `Mapa_de_salas_2026_1.xlsx`, aba visível "MAPA ATUALIZADO 2506" (as demais abas estão ocultas e são versões antigas).
-Critérios da gestora:
-- Não contar a sala 01 (uso reservado para outro projeto) nem a sala 18 (retirada da conta em 27/11).
-- Livre = célula vazia que aparece branca: tanto pintada de branco quanto SEM COR e sem nome (corrigido em 27/11; antes só o branco pintado era contado). Cinza fica fora da conta. Célula vazia com cor (ex.: rosa) não conta.
-- Funcionamento: seg a sex 08-12 e 13-19; sábado 08-13 (manhã 4 h, tarde 6 h, sábado 5 h).
-- Cada dia tem duas colunas. Com uma coluna cinza, a outra vale o turno inteiro; com as duas ativas, cada uma vale metade.
+Critérios da gestora (versão final, corrigida em 27/11):
+- Não contar a sala 01 (uso reservado para outro projeto) nem a sala 18 (retirada da conta).
+- As salas são COMPARTILHADAS: cada dia/turno tem duas células. O turno só é livre se as DUAS estiverem vazias (brancas, pintadas ou sem cor). Se uma tiver nome, o turno inteiro está ocupado.
+- Cinza fica fora da conta: com uma célula cinza, vale só a outra (vazia = livre; com nome = ocupado).
+- Célula vazia com cor (ex.: rosa) não conta como livre.
+- Turno livre vale as horas cheias: manhã 4 h, tarde 6 h, sábado 5 h (seg a sex 08-12 e 13-19; sábado 08-13).
 - Formato do relatório: "sala X: dias disponíveis, N horas", em horas semanais e mensais (4 semanas e 4,33).
 
-Resultado em 27/11/2026 (sem salas 01 e 18): 167 h/semana, 668 h/mês (4 sem.) ou 723 h/mês (4,33 sem.). Nenhuma sala 100% livre. Sábado responde por 30 h/semana.
-- Sala 03: qua manhã, qui tarde, sáb manhã (parcial), 10,5 h
-- Sala 04: seg/qua/sex manhã, ter/qui/sex tarde, sáb manhã (parcial), 17,5 h
-- Sala 05: ter tarde, qua tarde (parcial), sáb manhã (parcial), 11,5 h
+Resultado em 27/11/2026 (sem salas 01 e 18): 109 h/semana, 436 h/mês (4 sem.) ou 472 h/mês (4,33 sem.). Nenhuma sala 100% livre. Sábado responde por 15 h/semana.
+- Sala 03: qui tarde, 6 h
+- Sala 05: ter tarde, 6 h
 - Sala 06: seg manhã, 4 h
 - Sala 07: seg manhã, 4 h
-- Sala 09: seg manhã, ter manhã, sáb manhã (parcial), 6,5 h
-- Sala 10B: ter/qui/sex manhã, sex tarde, sáb manhã (parcial), 20,5 h
-- Sala 11: ter/qua/qui/sex tarde (metade de cada), 12 h
-- Sala 12: sex manhã, qui tarde (parcial), sáb manhã (parcial), 9,5 h
+- Sala 10B: ter/qui/sex manhã, sex tarde, 18 h
+- Sala 12: sex manhã, 4 h
 - Sala 13: sáb manhã, 5 h
-- Sala 14: seg manhã (parcial), 2 h
 - Sala 15: qua/sex manhã, qua/qui/sex tarde, sáb manhã, 31 h
-- Sala 16: seg manhã (parcial), qua manhã, seg/ter/qua tarde, 24 h
+- Sala 16: qua manhã, seg/ter/qua tarde, 22 h
 - Sala 17: seg manhã, sáb manhã, 9 h
 
-Pendência: confirmar se a coluna da direita do sábado (M), quando vazia e sem cor, é horário real (afeta as 30 h de sábado).
+Observações: sala 12 no sábado de manhã tem uma célula rosa vazia (deixada de fora). Salas 04, 09, 11 e 14 deixaram de ter turno livre com a regra das duas células.
